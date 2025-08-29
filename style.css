@@ -1,0 +1,93 @@
+body {
+    background-image: url(https://i.pinimg.com/736x/d7/85/11/d7851169efaa455184cff9d9d0b1bafb.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    height: 100vh;
+    text-align: center;s
+}
+
+h2 {
+  font-size: 2.5rem;
+  color: #603F26;
+  margin-bottom: 10px;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(180, 44, 44, 0.2);
+}
+p {
+    color: #d07c92;
+}
+
+.container {
+    background-image: url(https://i.pinimg.com/originals/be/5a/11/be5a11b56780bf2606179b60a595c79f.gif);
+    margin-top: 30px;
+    max-width: 80% !important;
+    padding: 20px;
+    border: 5px solid #3E3232;
+    background-color: #F1E7E7;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(245, 195, 195, 0.3);
+    width: 95%;
+    margin: 0 auto;
+}
+
+/* Button Styling */
+.btn-dark {
+    background-color: #FFDBDB;
+    border: none;
+    color: #603F26;
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 8px 16px;
+    transition: 0.3s ease;
+}
+
+.btn-dark:hover {
+    background-color: #603F26;
+    color: #FFDBDB;
+}
+
+.btn-dark:active {
+    background-color: #FFDBDB !important;
+    color: #603F26 !important;
+    box-shadow: none;
+    transform: scale(0.98);
+}
+
+/* Table Styling */
+table {
+    font-family: Arial, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 10px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table th, table td {
+    border: 1px solid #603F26;
+    text-align: center;
+    padding: 8px;
+}
+
+table th {
+    background-color: #603F26;
+    color: #FFF8F0;
+}
+
+/* Info Box Styling */
+.info-box {
+    background-color: #FFDBDB;
+    border: 2px solid #603F26;
+    text-align: center;
+    border-radius: 10px;
+    padding: 12px;
+    font-weight: 500;
+    margin-top: 15px;
+}
